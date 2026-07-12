@@ -1,0 +1,9 @@
+# Pinned to the versions used to produce the paper results.
+# recbole_patches.py restores compatibility with the newer torch/numpy/scipy below.
+recbole==1.2.0
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+scikit-learn>=1.2
+pyyaml>=6.0
